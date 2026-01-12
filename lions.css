@@ -1,12 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
 
 
-/* BACKGROUND */
-
-
 body {
-	background: url('https://ibb.co/N6gQP2Wd') center center fixed;
-	background-size: 100%;
 	font-family: 'Comic Relief';
-	color: #2e2a2b
 }
